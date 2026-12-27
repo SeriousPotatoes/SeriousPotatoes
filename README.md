@@ -12,7 +12,7 @@ I'm learning cybersecurity and building small, free tools that are easy for anyo
 
 | Project | What it does | Status |
 |---|---|---|
-| **[CTF Hint Coach](https://github.com/SeriousPotatoes/ctf-hint-coach)** | A Claude Skill for hacking practice challenges. It gives one small hint at a time, never the flag. | New. Good at crypto and forensics, weak at web |
+| **[CTF Hint Coach](https://github.com/SeriousPotatoes/ctf-hint-coach)** | A Claude Skill for hacking practice challenges. It gives one small hint at a time, not the answer. | New. Good at crypto and forensics, weak at web |
 | **[CTF Notebook](https://seriouspotatoes.github.io/ctf-notebook/)** ([code](https://github.com/SeriousPotatoes/ctf-notebook)) | Track what you tried on each challenge, see your solves by site, and turn your notes into write-ups. | Live |
 | **[Starlight Letters](https://seriouspotatoes.github.io/starlight-letters/)** ([code](https://github.com/SeriousPotatoes/starlight-letters)) | Write a love letter and send it as a link. It opens in a sky full of stars, with no sign-up and no server storing it. | Live |
 | **[Vault](https://github.com/SeriousPotatoes/vault)** | Offline password vault for your phone. Everything is encrypted on your own device. | Experimental, so don't keep real passwords in it yet |
