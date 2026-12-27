@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm SeriousPotatoes 🥔
 
-<!--
-**SeriousPotatoes/SeriousPotatoes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm learning cybersecurity and building small, free tools that are easy for anyone to use.
 
-Here are some ideas to get you started:
+## Featured: Universal Prompt Architect
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**A Claude Skill that turns messy typing into a clear prompt.** Type `prompt:` and a rough idea, then say `go` to run it in the same chat.
+
+**[See an example and install it →](https://github.com/SeriousPotatoes/universal-prompt-architect-skill)**
+
+## More projects
+
+| Project | What it does | Status |
+|---|---|---|
+| **[Starlight Letters](https://seriouspotatoes.github.io/starlight-letters/)** ([code](https://github.com/SeriousPotatoes/starlight-letters)) | Write a love letter and send it as a link. It opens in a sky full of stars, with no sign-up and no server storing it. | Live |
+| **[Vault](https://github.com/SeriousPotatoes/vault)** | Offline password vault for your phone. Everything is encrypted on your own device. | Experimental, so don't keep real passwords in it yet |
+
+## How I work
+
+- **Small and useful:** each tool does one job.
+- **Honest about limits:** I publish what I tested and what still goes wrong.
+- **Built with AI:** I make these with Claude's help.
+
+Found a bug or have an idea? [Open an issue](https://github.com/SeriousPotatoes/universal-prompt-architect-skill/issues).
